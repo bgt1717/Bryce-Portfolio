@@ -3,6 +3,7 @@ import ProjectItem from "./ProjectItem";
 import ProjectItemPic2 from "../assets/Retail.png";
 import ProjectItemPic3 from "../assets/NotesApp.png";
 import ProjectItemPic4 from "../assets/blog.png";
+import ProjectItemPic5 from "../assets/d1.png";
 import Tableau from "../assets/Tableau.png";
 
 function Projects() {
@@ -25,6 +26,18 @@ function Projects() {
             ]}
             githubUrl="https://github.com/bgt1717/MernBlog2"
             websiteDemo="https://townsendblog.onrender.com/"
+          />
+            <ProjectItem
+            img={ProjectItemPic5}
+            title="Customer Product Profitability - Analytics Dashboard"
+            stack="SQL Server, Python, Pandas, Power BI, DAX"
+            bullets={[
+                "Used SQL Server to query, join, and transform customer, product, and sales data to build an analytical dataset for profitability reporting.",
+                "Developed an interactive Power BI dashboard with DAX measures and visualizations to analyze revenue, costs, profit margins, product performance, and customer profitability.",
+                "Applied Python and Pandas for data cleaning, exploratory data analysis, and validation to identify sales trends, evaluate product profitability, and generate actionable business insights."
+              ]}
+            githubUrl="https://github.com/bgt1717/CustomerProductProfitability"
+            websiteDemo="https://app.powerbi.com/view?r=eyJrIjoiMWI4Y2Q5NzQtOTg5MS00OGMzLWFlMDktMThlNmExOGFjZWIxIiwidCI6IjI5YmJhNDE5LWUzYTUtNGVjZS1iMDBhLTc5NzUxMWQwMDdiNyJ9"
           />
             <ProjectItem
             img={ProjectItemPic2}
