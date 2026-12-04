@@ -72,7 +72,7 @@ function Projects() {
               "Designed MongoDB data models to store user accounts and notes, implementing user-specific data access and CRUD functionality.",
               "Implemented an organized note-management interface with folder organization and a streamlined editing experience to improve usability and productivity."
             ]}
-            githubUrl="https://github.com/bgt1717/CRUD_Project_VB"
+            githubUrl="https://github.com/bgt1717/Notes-Application"
             websiteDemo="https://notesapp-s8ix.onrender.com/"
           />
         </div>
