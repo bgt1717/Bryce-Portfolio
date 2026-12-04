@@ -32,7 +32,5 @@ Skills Demonstrated:
 - Responsive web design
 - CSS styling and layout
 - UI/UX development
-
-Git and GitHub version control
-
-Application deployment and hosting
+- Git and GitHub version control
+- Application deployment and hosting
