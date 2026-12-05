@@ -16,9 +16,9 @@ const Home = () => {
           <h1>Hi, I’m Bryce Townsend</h1>
 
           <p className="home-description">
-          Pricing analyst who turns data into smart decisions. 
-          With a background in analytics and full-stack development, I build both the insights and the tools behind them. 
-          I’m looking for opportunities in data analytics and software development.
+            Pricing Analyst turning data into smarter business decisions.
+            With a background in business analytics and full-stack development, I combine analytical thinking with technical skills to turn complex data into actionable insights. I build dashboards, analyze trends, and develop tools that support data-driven decision-making.
+            I'm currently exploring opportunities in data analytics, business intelligence, and pricing analysis.
           </p>
 
           <div className="home-buttons">
@@ -31,7 +31,7 @@ const Home = () => {
             </a>
 
             <a
-              href="https://drive.google.com/file/d/18Zh7zUWPuhtf5kynwA5WoezYj_jke5cv/view?usp=sharing"
+              href="https://drive.google.com/file/d/1ToseRZo23Y3R_rqfm8AlIP5QalMOrSSz/view?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
             >
