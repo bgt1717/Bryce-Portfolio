@@ -1,6 +1,6 @@
 import React from "react";
 import ProjectItem from "./ProjectItem";
-import ProjectItemPic2 from "../assets/Retail.png";
+import ProjectItemPic2 from "../assets/PA.png";
 import ProjectItemPic3 from "../assets/NotesApp.png";
 import ProjectItemPic4 from "../assets/blog.png";
 import ProjectItemPic5 from "../assets/d1.png";
