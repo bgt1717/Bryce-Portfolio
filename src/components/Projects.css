@@ -2,14 +2,13 @@
 /* Section background */
 .projects-section {
   background: linear-gradient(to right, #a5b4fc, #c7d2fe);
-  padding-bottom: 1rem;
 }
 
 /* Header container */
 .projects-header {
   max-width: 1100px;
   margin: auto;
-  padding: 1rem;
+
 }
 
 /* Title */
