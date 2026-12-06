@@ -1,0 +1,116 @@
+
+.career-section {
+  padding: 80px 20px;
+}
+
+.career-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.career-section h1 {
+  margin-bottom: 12px;
+  text-align: center;
+  font-size: 2.25rem;
+  font-weight: bold;
+}
+
+
+.career-intro {
+  margin: 0 auto 40px;
+  opacity: 0.75;
+  line-height: 1.6;
+  text-align: center;
+  max-width: 650px;
+}
+
+.career-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.career-item {
+  position: relative;
+  margin-bottom: 35px;
+}
+
+.career-marker {
+  display: none;
+}
+.career-card {
+  padding: 25px;
+  border: 1px solid rgba(128, 128, 128, 0.25);
+  border-radius: 12px;
+  background: var(--card-bg, transparent);
+}
+
+.career-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.career-header h3 {
+  margin: 0 0 6px;
+  font-size: 1.25rem;
+}
+
+.career-header h4 {
+  margin: 0;
+  font-weight: 500;
+  opacity: 0.75;
+}
+
+.career-date,
+.career-location {
+  font-size: 0.9rem;
+  opacity: 0.7;
+}
+
+.career-location {
+  margin-top: 12px;
+}
+
+.career-card ul {
+  padding-left: 20px;
+  line-height: 1.8;
+}
+
+.career-card li {
+  margin-bottom: 8px;
+}
+
+.career-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.career-skills span {
+  padding: 6px 12px;
+  border-radius: 20px;
+  background: rgba(59, 130, 246, 0.12);
+  color: #3b82f6;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 600px) {
+  .career-section {
+    padding: 55px 16px;
+  }
+
+  .career-header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .career-card {
+    padding: 18px;
+  }
+
+  .career-header h3 {
+    font-size: 1.1rem;
+  }
+}

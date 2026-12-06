@@ -47,6 +47,7 @@ const Navbar = () => {
         {/* Desktop Links */}
         <nav className="navbar-links">
           <a href="#Home">Home</a>
+          <a href="#career">Career</a>
           <a href="#Projects">Projects</a>
           <a href="#Contact">Contact</a>
         </nav>
@@ -75,6 +76,7 @@ const Navbar = () => {
       {open && (
         <div className="navbar-mobile">
           <a onClick={() => setOpen(false)} href="#Home">Home</a>
+          <a onClick={() => setOpen(false)} href="#career">Career</a>
           <a onClick={() => setOpen(false)} href="#Projects">Projects</a>
           <a onClick={() => setOpen(false)} href="#Contact">Contact</a>
         </div>
