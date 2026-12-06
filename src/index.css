@@ -60,7 +60,7 @@ body {
   padding: 4rem 1.5rem; /* vertical + side spacing */
   display: flex;
   justify-content: center; /* centers section-inner */
-  padding: 5rem 1.5rem;
+  padding: 1rem 1.5rem;
   background-color: var(--bg-color);
 }
 

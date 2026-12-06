@@ -5,7 +5,7 @@ function CareerExperience() {
     <section id="career" className="career-section">
       <div className="career-container">
 
-        <h1>Career Experience</h1>
+        <h1 className="section-title">Career Experience</h1>
 
         <p className="career-intro">
           My professional experience combines retail operations,
