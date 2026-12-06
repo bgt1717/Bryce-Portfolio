@@ -17,7 +17,7 @@ const Home = () => {
 
           <p className="home-description">
           Pricing Analyst turning data into smarter business decisions.
-          I hold a Bachelor of Science in Computer Science from Texas State University, with a background in business analytics and full-stack development. I combine analytical thinking with technical skills to transform complex data into actionable insights. I build dashboards, analyze business trends, and develop tools that support data-driven decision-making.
+          I hold a Bachelor of Science in Computer Science from Texas State University, with a background in business analytics and full-stack development.I build dashboards, analyze business trends, and develop tools that support data-driven decision-making.
           I'm currently exploring opportunities in data analytics, business intelligence, and pricing analysis, where I can leverage my technical background and business experience to drive meaningful results.
           </p>
 
