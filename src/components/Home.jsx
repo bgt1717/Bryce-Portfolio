@@ -30,7 +30,7 @@ const Home = () => {
             </a>
 
             <a
-              href="https://drive.google.com/file/d/1ToseRZo23Y3R_rqfm8AlIP5QalMOrSSz/view?usp=sharing"
+              href="https://drive.google.com/file/d/1Vas8ZU2rF6k_ZrvOUBKrVqrtA_1GUh_C/view?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
             >
