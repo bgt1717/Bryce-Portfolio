@@ -3,6 +3,7 @@ import Projects from './components/Projects';
 import Contact from './components/Contact';
 import Navbar from './components/Navbar';
 import CareerExperience from "./components/CareerExperience";
+import Education from './components/Education';
 
 
 function App() {
@@ -13,6 +14,7 @@ function App() {
         <Navbar />
         <Home/>
         <CareerExperience/>
+        <Education/>
         <Projects/>
         <Contact />
       </div>
