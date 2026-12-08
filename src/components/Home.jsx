@@ -1,3 +1,4 @@
+
 import React from "react";
 import "./Home.css";
 import profileImg from "../assets/me.jpg";
@@ -16,8 +17,13 @@ const Home = () => {
           <h1>Hi, I’m Bryce Townsend</h1>
 
           <p className="home-description">
-          I hold a B.S. in Computer Science from Texas State University, with experience in business analytics and full-stack development. I build dashboards, analyze trends, and develop tools that support data-driven decisions.
-          I'm exploring opportunities in data analytics, business intelligence, and pricing analysis where I can combine technical skills and business experience to drive results.
+            I hold a B.S. in Computer Science from Texas State University,
+            with experience in business analytics and full-stack development.
+            I build dashboards, analyze trends, and develop tools that support
+            data-driven decisions.
+            I'm exploring opportunities in data analytics, business
+            intelligence, and pricing analysis where I can combine technical
+            skills and business experience to drive results.
           </p>
 
           <div className="home-buttons">
@@ -27,6 +33,14 @@ const Home = () => {
               rel="noopener noreferrer"
             >
               <button className="btn secondary">GitHub</button>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/bryce-townsend-426289237/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <button className="btn secondary">LinkedIn</button>
             </a>
 
             <a
