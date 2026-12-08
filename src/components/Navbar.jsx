@@ -47,7 +47,7 @@ const Navbar = () => {
         {/* Desktop Links */}
         <nav className="navbar-links">
           <a href="#Home">Home</a>
-          <a href="#career">Career</a>
+          <a href="#Career">Career</a>
           <a href="#Education">Education</a>
           <a href="#Skills">Skills</a>
           <a href="#Projects">Projects</a>

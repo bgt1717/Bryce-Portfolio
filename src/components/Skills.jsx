@@ -3,7 +3,7 @@ import "./Skills.css";
 
 function Skills() {
   return (
-    <section id="skills" className="skills-section">
+    <section id="Skills" className="skills-section">
       <div className="skills-container">
 
         <h1 className="section-title">Technical Skills</h1>

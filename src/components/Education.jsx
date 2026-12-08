@@ -3,7 +3,7 @@ import "./Education.css";
 
 function Education() {
   return (
-    <section id="education" className="education-section">
+    <section id="Education" className="education-section">
       <div className="education-container">
 
         <h1 className="section-title">Education</h1>

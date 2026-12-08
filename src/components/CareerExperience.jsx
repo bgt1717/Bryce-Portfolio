@@ -2,7 +2,7 @@ import "./CareerExperience.css";
 
 function CareerExperience() {
   return (
-    <section id="career" className="career-section">
+    <section id="Career" className="career-section">
       <div className="career-container">
 
         <h1 className="section-title">Career Experience</h1>
