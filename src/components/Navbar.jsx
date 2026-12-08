@@ -48,6 +48,8 @@ const Navbar = () => {
         <nav className="navbar-links">
           <a href="#Home">Home</a>
           <a href="#career">Career</a>
+          <a href="#Education">Education</a>
+          <a href="#Skills">Skills</a>
           <a href="#Projects">Projects</a>
           <a href="#Contact">Contact</a>
         </nav>
@@ -76,7 +78,9 @@ const Navbar = () => {
       {open && (
         <div className="navbar-mobile">
           <a onClick={() => setOpen(false)} href="#Home">Home</a>
-          <a onClick={() => setOpen(false)} href="#career">Career</a>
+          <a onClick={() => setOpen(false)} href="#Career">Career</a>
+          <a onClick={() => setOpen(false)} href="#Education">Education</a>
+          <a onClick={() => setOpen(false)} href="#Skills">Skills</a>
           <a onClick={() => setOpen(false)} href="#Projects">Projects</a>
           <a onClick={() => setOpen(false)} href="#Contact">Contact</a>
         </div>
