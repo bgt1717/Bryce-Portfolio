@@ -23,6 +23,7 @@ function Skills() {
               <span>Power BI</span>
               <span>Excel</span>
               <span>Python</span>
+              <span>R</span>
               <span>Pandas</span>
               <span>DAX</span>
               <span>Tableau</span>
