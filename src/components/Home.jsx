@@ -44,7 +44,7 @@ const Home = () => {
             </a>
 
             <a
-              href="https://drive.google.com/file/d/1v55gt01HRhrlwsHp_eW38XVz5qnMCxCM/view?usp=sharing"
+              href="https://drive.google.com/file/d/1IralvCvkvZK7mQQEXiJELF_Lgxw9lCsu/view?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
             >
